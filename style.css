@@ -1,0 +1,37 @@
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #1e1e1e;
+  font-family: Arial, sans-serif;
+}
+
+.counter-box {
+  background: #2c2c2c;
+  padding: 30px 40px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(0,0,0,0.4);
+}
+
+h1 {
+  font-size: 60px;
+  color: white;
+  margin-bottom: 25px;
+  transition: color 0.3s ease;
+}
+
+.buttons button {
+  font-size: 18px;
+  padding: 10px 18px;
+  margin: 5px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.buttons button:hover {
+  background: #444;
+  color: white;
+}
